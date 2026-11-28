@@ -1,0 +1,11 @@
+# Python virtual environment
+.venv/
+
+# Local environment variables
+.env
+
+# Raw data
+data/raw/
+
+# Python caches
+__pycache__/
